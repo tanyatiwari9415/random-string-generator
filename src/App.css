@@ -1,0 +1,21 @@
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 80px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+h2 {
+  margin-top: 20px;
+  color: blue;
+}
